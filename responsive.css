@@ -1,0 +1,91 @@
+@media screen and (max-width: 1385px) {
+    .newsLetter .letter-text {
+        width: 26%;}
+    .newsLetter .form-box {
+        width: 38%;}
+       
+}
+@media screen  and ( max-width: 1285px) {
+    .newsLetter .letter-text span {
+        color: #222;
+        font-size: 17px;
+        letter-spacing: 1px;
+    }
+    .newsLetter .letter-text p {
+        font-size: 32px;}
+        .newsLetter .form-box form input {
+            width: 380px;}
+            .newsLetter .form-box form .sub {
+                width: 104px;}
+}
+@media screen and (max-width: 1185px){
+    main .fragrant {
+        width: 41%;
+        height: 83%;
+    }
+        .fr-text p {
+             letter-spacing: -0.5px;
+             line-height: 27px;}
+            main .fragrant span {
+                font-family: var(--fontSerif);
+                padding: 27px;
+            }
+            main .fragrant h2 {
+                font-size: 34px;}
+                .buttons {    height: 21%;
+                }
+            .news-container {
+                height: 72%;
+            }
+                .news-box p {
+               line-height: 23px;
+            }
+            .newsLetter .letter-text p {
+                font-size: 28px;
+            }
+            .newsLetter .form-box form input {
+                width: 329px;
+            }
+            .carts {
+               height: 25px; 
+            }
+               footer {
+                 height: 416px;
+                }
+
+
+               
+}
+@media  screen and (max-width: 1085px){
+    header .info-block {
+        height: 43px;
+    }
+        #aboutUs .about-content .lists {
+            width: 66%;
+        }
+        #best {
+        height: 507px;
+        }
+        .newsLetter .letter-text p {
+            font-size: 24px;
+       }
+       .newsLetter .form-box form input {
+        width: 302px;
+        height: 43px;
+       }
+}
+@media screen and (max-width:985px){
+    .info-block .info1 .info-text p {
+            font-size: 20px;
+        }
+        .perfum {
+        height: 69%;
+        }
+        .perfum .img2 {
+            background: url(img/menPerfum.jpg) no-repeat center / cover;
+            margin-top: 6%;
+        }
+        #aboutUs .about-content .lists {
+            width: 72%;
+            height: 29%;}
+}

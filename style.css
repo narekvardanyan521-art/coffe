@@ -1,0 +1,1096 @@
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     transition: all .3s;
+     user-select: none;
+}
+
+*::after, ::before, ::placeholder {
+     transition: .3s;
+}
+
+:root {
+     --brownColor: #834d34;
+     --whiteColor: #fff;
+     --light: #f6f1ee;
+     --lightBlack: #8f7a82;
+     --fontSerif: sans-serif;
+}
+
+main {
+     width: 100%;
+     height: 700px;
+     background: var(--light);
+     position: relative;
+
+}
+
+main::after {
+     content: '';
+     position: absolute;
+     top: 0;
+     right: 0;
+     width: 60%;
+     height: 100%;
+     background: url(parfums.jpg) no-repeat center / cover;
+}
+
+header {
+     width: 100%;
+     height: 130px;
+     position: absolute;
+     z-index: 1;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-direction: column;
+}
+
+header .info-block {
+     width: 85%;
+     height: 30px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+header .info-block .time-box {
+     width: 25%;
+     height: 100%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 15px;
+}
+
+header .info-block .time-box .clock {
+     color: var(--brownColor);
+}
+
+header .info-block .time-box p {
+     color: #444;
+}
+
+header .info-block .icon-box {
+     width: 25%;
+     height: 100%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 10px;
+}
+
+header .info-block .icon-box i {
+     color: #622903;
+     padding: 0 15px;
+     border-right: 1px solid #622903;
+     cursor: pointer;
+}
+
+header .info-block .icon-box i:hover {
+     color: #fc9551;
+}
+
+header .logo-menu {
+     width: 85%;
+     height: 100px;
+     background: var(--whiteColor);
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+}
+
+header .logo-menu .logoImg {
+     width: 200px;
+     object-fit: cover;
+     object-position: center;
+}
+
+nav {
+     width: 45%;
+     height: 100%;
+}
+
+nav .menu {
+     height: 100%;
+     list-style: none;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}    
+
+nav .menu .menu-list {
+     position: relative;
+}
+
+nav .menu .menu-list a {
+     text-decoration: none;
+     color: var(--brownColor);
+}
+
+nav .menu .menu-list a:hover {
+     color: #e98b63;
+}
+
+.drop-menu {
+     position: absolute;
+     top: 150%;
+     left: -30%;
+     background: var(--whiteColor);
+     width: 210px;
+     height: 200px;
+     list-style: none;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: flex-start;
+     gap: 20px;
+     padding: 20px;
+     clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+}
+
+nav .menu .menu-list:hover .drop-menu {
+     clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+header .logo-menu .call {
+     width: 150px;
+     height: 50px;
+     background: var(--brownColor);
+     color: var(--whiteColor);
+     cursor: pointer;
+     border: none;
+     font-weight: bold;
+}
+
+header .logo-menu .call i {
+     padding-right: 5px;
+}
+
+header .logo-menu .call:hover {
+     margin-top: -20px;
+}
+
+main .fragrant {
+     width: 40%;
+     height: 80%;
+     position: absolute;
+     top: 20%;
+     left: 5%;
+     z-index: 1;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+}
+
+main .fragrant span {
+     font-family: var(--fontSerif);
+     padding: 20px;
+}
+
+main .fragrant h2 {
+     padding: 10px 20px;
+     background: var(--light);
+     font-size: 40px;
+     font-family: var(--fontSerif);
+     letter-spacing: 1px;
+     color: var(--brownColor);
+}
+
+.fr-text {
+     width: 65%;
+     height: 15%;
+}
+
+
+.fr-text p {
+     letter-spacing: .5px;
+     color: var(--lightBlack);
+     line-height: 25px;
+     font-family: var(--fontSerif);
+     padding-left: 20px;
+}
+
+.buttons {
+     width: 67%;
+     height: 20%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 20px;
+}
+
+.learn {
+     width: 150px;
+     height: 55px;
+     border: 1px solid var(--brownColor);
+     font-family: var(--fontSerif);
+     font-size: 16px;
+     cursor: pointer;
+}
+
+.learn:hover {
+     margin-top: -20px;
+}
+
+.but1 {
+     background: var(--brownColor);
+     color: var(--whiteColor);
+}
+
+.but2 {
+     color: #834d34;
+}
+
+.info-block {
+     width: 100%;
+     height: 150px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 30px;
+
+}
+
+.info-block .info1 {
+     width: 22%;
+     height: 50%;
+     border-right: 1px solid #834d3475;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+.info-block .info1 i {
+     font-size: 45px;
+     color: transparent;
+     -webkit-text-stroke: 2px var(--brownColor);
+}
+
+.info-block .info1 .info-text {
+     width: 75%;
+     height: 100%;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: flex-start;
+}
+
+.info-block .info1 .info-text p {
+     font-weight: bold;
+     font-size: 25px;
+     color: var(--brownColor);
+     font-family: var(--fontSerif);
+}
+
+.info-block .info1 .info-text span {
+     color: var(--lightBlack);
+     padding-top: 10px;
+}
+
+
+.perfum-product {
+     width: 100%;
+     height: 600px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 50px;
+}
+
+.perfum {
+     width: 45%;
+     height: 80%;
+}
+
+.perfum p {
+     font-family: var(--fontSerif);
+     font-size: 18px;
+     /* letter-spacing: .5px; */
+     color: #444;
+}
+
+.perfum h2 {
+     font-family: var(--fontSerif);
+     font-size: 37px;
+     color: var(--brownColor);
+     font-weight: normal;
+     letter-spacing: 1px;
+}
+
+.perfum .perfum-img {
+     width: 100%;
+     height: 80%;
+     background: url(img/perfume.jpg) no-repeat center / cover;
+     margin-top: 5.3%;
+}
+
+.perfum .perfum-img .perfum-black {
+     width: 100%;
+     height: 100%;
+     background: rgba(0, 0, 0, .4);
+     display: flex;
+     flex-direction: column;
+     justify-content: flex-end;
+     align-items: flex-start;
+}
+
+.perfum .perfum-img .perfum-black p {
+     color: var(--whiteColor);
+     font-family: var(--fontSerif);
+     font-size: 30px;
+     letter-spacing: -1px;
+     padding: 0 20px;
+}
+
+.perfum .perfum-img .perfum-black .see {
+     margin: 0 20px;
+     padding: 15px 5px;  
+     background: none;
+     border: none;
+     color: var(--whiteColor);
+     font-weight: bold;
+     letter-spacing: 1px;
+}
+
+.perfum .perfum-img .perfum-black:hover {
+     background: rgba(0, 0, 0, .7);
+}
+
+.perfum .img2 {
+     background: url(img/menPerfum.jpg) no-repeat center / cover;
+     margin-top: 9%;
+}
+
+#aboutUs {
+     width: 100%;
+     height: 600px;
+     background: url(img/aboutBackground.png) no-repeat 100% 90% / contain;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 30px;
+}
+
+#aboutUs .aboutImg {
+     width: 35%;
+     height: 85%;
+     object-fit: cover;
+     object-position: center;
+}
+
+#aboutUs .about-content {
+     width: 50%;
+     height: 80%;
+}
+
+#aboutUs .about-content span {
+     font-size: 20px;
+     font-family: var(--fontSerif);
+     letter-spacing: .5px;
+}
+
+#aboutUs .about-content h2 {
+     color: var(--brownColor);
+     font-family: var(--fontSerif);
+     font-size: 37px;
+     padding: 10px 0;
+}
+
+#aboutUs .about-content p {
+     color: var(--lightBlack);
+     padding-left: 10px;
+     line-height: 26px;
+     font-family: var(--fontSerif);
+     /* color: #A05F43; */
+}
+
+#aboutUs .about-content .lists {
+     width: 60%;
+     height: 30%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+#aboutUs .about-content .lists ul {
+     list-style: none;
+     line-height: 25px;
+     font-family: var(--fontSerif);
+     color: #444;
+     margin-left: 10px;
+}
+
+#aboutUs .about-content .lists ul i {
+     color: #A05F43;
+}
+
+.buttons2 {
+     justify-content: flex-start;
+     padding-left: 10px;
+}
+
+#best {
+     width: 100%;
+     height: 500px;
+     background: url(img/bride.jpg) no-repeat center / cover fixed;
+     display: flex;
+     justify-content: flex-start;
+     align-items: center;
+}
+
+#best .content {
+     width: 40%;
+     height: 40%;
+     color: var(--whiteColor);
+     font-family: var(--fontSerif);
+     padding-left: 50px;
+}
+
+#best .content span {
+     font-size: 18px;
+}
+
+#best .content h2 {
+     font-size: 35px;
+}
+
+#best .content p {
+     padding-top: 15px;
+     line-height: 26px;
+}
+
+#variants {
+     width: 100%;
+     height: 600px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 20px;
+}
+
+#variants .variant-box {
+     width: 40%;
+     height: 80%;
+     background: url(img/variant.jpg) no-repeat center / cover;
+     display: flex;
+     justify-content: center;
+     align-items: flex-end;
+}
+
+#variants .variant-box .variant-content {
+     width: 90%;
+     height: 55%;
+     background: var(--whiteColor);
+     padding: 20px;
+     font-family: var(--fontSerif);
+}
+
+#variants .variant-box .variant-content span {
+     font-size: 18px;
+}
+
+#variants .variant-box .variant-content h2 {
+     color: var(--brownColor);
+     font-size: 40px;
+     padding: 10px 0 15px;
+}
+
+#variants .variant-box .variant-content p {
+     color: var(--lightBlack);
+     line-height: 26px;
+     padding-bottom: 10%;
+}
+
+#variants .variant-container {
+     width: 50%;
+     height: 80%;
+     display: flex;
+     justify-content: space-between;
+     flex-wrap: wrap;
+     row-gap: 27px;
+}
+
+#variants .variant-container .imgs {
+     width: 47%;
+     height: 47%;
+     background: url(img/citrus.jpeg) no-repeat center / cover;
+}
+
+.imgs .black-fon {
+     width: 100%;
+     height: 100%;
+     display: flex;
+     flex-direction: column;
+     justify-content: flex-end;
+     align-items: flex-start;
+     padding: 20px;
+     color: var(--whiteColor);
+     font-family: var(--fontSerif);
+}
+
+.imgs .black-fon p {
+     font-size: 23px;
+     font-weight: bold;
+     transform: translateY(30px);
+     opacity: 0;
+}
+
+.imgs .black-fon .see {
+     padding: 4px;
+     background: none;
+     border: none;
+     color: var(--whiteColor);
+     font-weight: bold;
+     font-size: 16px;
+     transform: translateY(30px);
+     opacity: 0;
+}
+
+.imgs:hover .black-fon {
+     background: rgba(0, 0, 0, 0.4);
+}
+
+.imgs:hover p, .imgs:hover .see {
+     transform: translateY(0);
+     opacity: 1;
+}
+
+#variants .variant-container .imgs2 {
+     background: url(img/lily.jpg) no-repeat center / cover;
+}
+
+#variants .variant-container .imgs3 {
+     background: url(img/flowers.jpeg) no-repeat center / cover;
+}
+
+#variants .variant-container .imgs4 {
+     background: url(img/water.jpeg) no-repeat center / cover;
+}
+
+#products {
+     width: 100%;
+     height: 1000px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     gap: 20px;
+     position: relative;
+}
+
+.product-text {
+     width: 36%;
+     height: 15%;
+     text-align: center;
+     font-family: var(--fontSerif);
+}
+
+.product-text span {
+     font-size: 18px;
+}
+
+.product-text h2 {
+     color: var(--brownColor);
+     font-size: 35px;
+     padding: 10px 0 15px;
+}
+
+.product-text p {
+     color: var(--lightBlack);
+     line-height: 25px;
+}
+
+.prod-container {
+     width: 75%;
+     height: 80%;
+     position: relative;
+}
+
+.inp {
+     position: absolute;
+     top: 3%;
+     left: calc(var(--r) * 21.5%);
+     appearance: none;
+     width: 150px;
+     height: 50px;
+     border: 1px solid var(--brownColor);
+     cursor: pointer;
+}
+
+.inp::after {
+     content: '';
+     width: 100%;
+     height: 100%;
+     position: absolute;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     font-size: 17px;
+     color: #A05F43;
+}
+
+.inp:hover::after {
+     background: var(--brownColor);
+     color: var(--whiteColor);
+}
+
+.inp1::after {
+     content: 'Popular';
+}
+
+.inp2::after {
+     content: 'Best Selling';
+}
+
+.inp3::after {
+     content: 'Top Rated';
+}
+
+.prod-block {
+     width: 100%;
+     height: 90%;
+     position: absolute;
+     top: 10%;
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: space-between;
+     align-items: center;
+     gap: 20px;
+}
+
+.prod-block .prod {
+     width: 23%;
+     height: 45%;
+     text-align: center;
+     box-shadow: 2px 2px 2px var(--lightBlack);
+     display: none;
+}
+
+.prod-block .prod .img-box {
+     width: 100%;
+     height: 65%;
+     background: var(--light);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+
+.prod-block .prod .img-box img {
+     width: 60%;
+}
+
+.prod-block .prod .img-box:hover img {
+     transform: scale(1.3) rotate(-20deg);
+} 
+
+.prod-block .prod h3 {
+     color: var(--brownColor);
+     padding: 10px 0 5px;
+     font-size: 20px;
+     font-family: var(--fontSerif);
+}
+
+.prod-block .prod p {
+     color: var(--lightBlack);
+     padding-bottom: 10px;
+}
+
+.prod-block .prod span {
+     font-weight: bold;
+}
+
+.prod-block .prod1 {
+     display: none;
+}
+
+.prod-block .prod2 {
+     display: none;
+}
+
+.prod-block .prod3 {
+     display: none;
+}
+
+.inp1:checked ~ .prod-block .prod1 {
+     display: block;
+} 
+
+.inp2:checked ~ .prod-block .prod2 {
+     display: block;
+} 
+
+.inp3:checked ~ .prod-block .prod3 {
+     display: block;
+} 
+
+.sale {
+     width: 100%;
+     height: 400px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 30px;
+}
+
+.sale .sale-box {
+     width: 45%;
+     height: 80%;
+     background-color: var(--light);
+     background-image: url(img/aboutBackground.png);
+     background-size: cover;
+     background-position: left;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 40px;
+}
+
+.sale .sale-box .pinkRose {
+     width: 35%;
+}
+
+.sale .sale-box .pinkRose:hover {
+     transform: scale(1.1);
+}
+
+.sale .sale-box .sale-contant {
+     width: 50%;
+     height: 45%;
+}
+
+.sale .sale-box .sale-contant span {
+     font-size: 18px;
+}
+
+.sale .sale-box .sale-contant h3 {
+     color: var(--brownColor);
+     font-family: var(--fontSerif);
+     font-size: 28px;
+     padding: 10px 0;
+}
+
+.shop {
+     background: none;
+     color: var(--brownColor);
+     border: none;
+     font-size: 16px;
+     cursor: pointer;
+}
+
+.become {
+     width: 100%;
+     height: 500px;
+     background: url(img/become.jpg) no-repeat center / cover fixed;
+}
+
+.become-container {
+     width: 100%;
+     height: 100%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background: rgba(0, 0, 0, .6);
+}
+
+.become-content {
+     width: 35%;
+     height: 70%;
+     text-align: center;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-direction: column;
+     color: var(--whiteColor);
+     font-family: var(--fontSerif);
+     padding: 20px;
+     gap: 15px;
+}
+
+.become-content span {
+     font-size: 17px;
+}
+
+.become-content h2 {
+     font-size: 35px;
+}
+
+.become-content p {
+     line-height: 25px;
+}
+
+.become-content .btn-online {
+     width: 140px;
+     height: 50px;
+     border: 2px solid var(--whiteColor);
+     background: none;
+     color: var(--whiteColor);
+     cursor: pointer;
+     font-size: 16px;
+     letter-spacing: .5px;
+     transform: translateY(20px);
+}
+
+.become-content .btn-online:hover {
+     transform: translateY(10px);
+}
+
+#news {
+     width: 100%;
+     height: 750px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+}
+
+.our-news {
+     width: 80%;
+     height: 15%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+.our-news .news1 {
+    width: 300px;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: var(--fontSerif);
+}
+
+.our-news .news1 span {
+     color: #222;
+     font-size: 18px;
+     letter-spacing: 1px;    
+}
+
+.our-news .news1 h2 {
+     color: var(--brownColor);
+     font-size: 35px;
+     letter-spacing: 1px;
+}
+
+.news-container {
+     width: 80%;
+     height: 85%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+.news-box {
+     width: 31%;
+     height: 90%;
+}
+
+.news-box .newsImg {
+     width: 100%;
+     height: 60%;
+     background: url(img/girl.jpg) no-repeat center / cover;
+     position: relative;
+}
+
+.news-box .newsImg::after {
+     content: 'Perfume';
+     width: 120px;
+     height: 40px;
+     background: var(--whiteColor);
+     position: absolute;
+     bottom: 0;
+     left: 0;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     color: var(--brownColor);
+     font-size: 17px;
+     letter-spacing: 1px;
+     font-family: var(--fontSerif);
+}
+
+.news-box h3 {
+     color: var(--brownColor);
+     font-size: 27px;
+     font-weight: normal;
+     padding: 15px 0;
+}
+
+.news-box p {
+     color: var(--lightBlack);
+     font-family: var(--fontSerif);
+     line-height: 25px;
+     letter-spacing: .5px;
+     padding-bottom: 10px;
+}
+
+.news-box:nth-child(2) .newsImg {
+     background: url(img/testing-and-buying.jpg) no-repeat center / cover;
+}
+
+.news-box:nth-child(2) .newsImg::after {
+     content: 'Business';
+}
+
+.news-box:nth-child(3) .newsImg {
+     background: url(img/man.jpg) no-repeat center / cover;
+}
+
+.news-box:nth-child(3) .newsImg::after {
+     content: 'News';
+}
+
+.newsLetter {
+     width: 100%;
+     height: 250px;
+     background: url(img/letter-img.png) no-repeat center / cover;
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+}
+
+.newsLetter .letter-text {
+     width: 25%;
+     height: 80%;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: flex-start;
+     font-family: var(--fontSerif);
+}
+
+.newsLetter .letter-text span {
+     color: #222;
+     font-size: 18px;
+     letter-spacing: 1px;
+}
+
+.newsLetter .letter-text p {
+     font-size: 35px;
+     color: var(--brownColor);
+     letter-spacing: 1.5px;
+     font-weight: bold;
+}
+
+.newsLetter .form-box {
+     width: 35%;
+     height: 80%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+.newsLetter .form-box form input {
+     width: 400px;
+     height: 52px;
+     border: none;
+     outline: none;
+     padding: 0 10px;
+     background: var(--light);
+}
+
+.newsLetter .form-box form .sub {
+     width: 120px;
+     height: 50px;
+     border: 1px solid var(--brownColor);
+     color: var(--brownColor);
+     background: none;
+     cursor: pointer;
+}
+
+footer {
+     width: 100%;
+     height: 400px;
+     background: var(--brownColor);
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;   
+     gap: 15px;  
+     padding: 20px;
+}
+
+.footer-top {
+     width: 35%;
+     height: 130px;
+     text-align: center;
+     color: var(--whiteColor);
+}
+
+.footer-top .footerImg {
+     width: 40%;
+}
+
+.footer-top p {
+     padding-top: 15px;
+     font-family: var(--fontSerif);
+     line-height: 25px;
+}
+
+footer hr {
+     width: 90%;  
+     height: .5px;  
+     border: 1px solid #ffffff52;
+}
+
+.footer-info {
+     width: 90%;
+     height: 180px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     color: var(--whiteColor);
+     font-family: var(--fontSerif);
+}
+
+.footer-info .footer-box {
+     width: 23%;
+     height: 80%;
+}
+
+.footer-info .footer-box h3 {
+     font-size: 25px;
+}
+
+.footer-info .footer-box:nth-child(1) p {
+     padding: 15px 0;
+}
+
+.footer-info .footer-box p {
+     line-height: 27px;
+}
+
+.carts {
+     width: 80%;
+     height: 30px;
+     display: flex;
+     justify-content: flex-start;
+     align-items: center;
+     gap: 20px;
+     font-size: 25px;
+}
+
+.footer-bottom {
+     width: 90%;
+     height: 30px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     color: var(--whiteColor);
+}
+
+.footer-bottom .bottom-right {
+     width: 10%;
+     height: 100%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;     
+}
+
+.footer-bottom .bottom-right span:hover {
+     color: #e98b63;
+}
+
